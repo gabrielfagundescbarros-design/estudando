@@ -6,6 +6,7 @@ public class Main {
     public static void main(String[] args) {
         
         ArrayList<Veiculo> listaCarros = new ArrayList<>();
+        ArrayList<ResumoCarro> resumos = new ArrayList<>();
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("Quantos carros deseja cadastrar?");
@@ -47,6 +48,14 @@ public class Main {
         
         for (Veiculo c : listaCarros) {     
             c.exibirInfo();
+            if (c instanceof Carro carro) {
+                resumos.add(new ResumoCarro(carro.getMarca(), carro.getModelo(), carro.getPreco()));
+            }
+        }
+        
+        System.out.println("\nResumos dos carros cadastrados:");
+        for (ResumoCarro resumo : resumos) {
+            System.out.println(resumo.formatar());
         }
     }
 }

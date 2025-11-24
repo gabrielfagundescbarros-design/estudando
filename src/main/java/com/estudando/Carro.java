@@ -32,7 +32,7 @@ public class Carro extends Veiculo implements Vendavel {
         System.out.printf("%-20s %-20s\n", "Marca: " + getMarca(), "Modelo: " + getModelo());
         System.out.printf("%-20s %-20s\n", "Carroceria: " + getCarroceria(), "Cor: " + getCor());
         System.out.printf("%-20s %-20s\n", "Ano: " + getAno(), "Km: " + getKm());
-        System.out.printf("%-20s %-20s\n", String.format("Tabela: %.2f", getTabela()), String.format("Preço: %.2f", getPreco()));
+        System.out.printf("%-20s %-20s\n", String.format("Tabela: R$ %.2f", getTabela()), String.format("Preço: R$ %.2f", getPreco()));
         System.out.println("---------------------------------------------");
     }
     
